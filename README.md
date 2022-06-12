@@ -5,13 +5,8 @@
 - [ ] Aceptar el assignment y clonar el repositorio con el ejercicio
 - [ ] Reemplazar la lista de integrantes con los nombres de los integrantes del equipo en el archivo README.md
 
-## Integrantes
-
-**Equipo:**  Team Rocket
-
-- Ayelen Garcia (@ayelenMacarena)
-- Federico Romero (@fecheromero)
-- Juan Fernandes (@juanFdS)
+- **Nombre:**
+- **Legajo:**
 
 ## Pre-requisitos
 
