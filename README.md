@@ -3,7 +3,7 @@
 ## Tareas
 
 - [ ] Aceptar el assignment y clonar el repositorio con el ejercicio
-- [ ] Reemplazar la lista de integrantes con los nombres de los integrantes del equipo en el archivo README.md
+- [ ] Reemplazar nombre y legajo en el archivo README.md
 
 - **Nombre:**
 - **Legajo:**
