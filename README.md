@@ -24,6 +24,7 @@ Cada habilidad especial tiene un puntaje relacionado:
 - camuflaje, 25.
 - lanzar hielo, 40.
 - resistencia termica, 30.
+- cuerpo de metal, 10.
 
 ## Peligrosidad
 
