@@ -35,19 +35,27 @@ Si la peligrosidad es entre 0 y 50 es **inofensivo**.
 Si es entre 51 y 100 es **amenazante**.
 Si es mayor a 100 es **peligroso**.
 
-## puede volar?
+Queremos poder contestar: ¿De qué categoría es cierto dragón?
+
+## ¿Puede volar?
+
 Queremos saber a su vez si un drágon vuela que se cumple si el tamaño de sus alas es mayor a la mitad del tamaño del drágon o si posee la habilidad levitar.
 
-## más peligrosos.
-Un drágon es más peligroso si tiene mayor nivel de peligrosidad.
+## Más peligrosos
 
-## el más peligroso.
+Un drágon es más peligroso si tiene mayor nivel de peligrosidad.
+Se quiere poder contestar si un dragón es más peligroso que otro.
+
+## El más peligroso.
+
 Queremos saber cual es el drágon más peligroso que se cumple si no existe otro más peligroso que él.
 
-## rivales
+## Rivales
+
 2 drágones son rivales si tienen la misma **categoria** y la misma **habilidad especial**.
 
-## se puede defender 
+## Se puede defender 
+
 Un **drágon** se puede defender de otro si su habilidad  sirven para defenderse contra la del otro:
 - Cuerpo de metal sirve contra escupir acido.
 - Escupir acido no sirve contra el hielo.
